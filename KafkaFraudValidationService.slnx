@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FraudApiMock/FraudApiMock.csproj" Id="f858f4d2-3ddd-40f2-aa55-83528c58a85f" />
+  <Project Path="KafkaFraudValidationService/KafkaFraudValidationService.csproj" />
+</Solution>
